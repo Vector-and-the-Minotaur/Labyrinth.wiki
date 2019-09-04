@@ -18,5 +18,5 @@ Stretch: As a user, I want to see confirmation that Vector has won the maze. 13 
 
 Stretch: As developers, we want to utilize the existing SDK to create a custom victory emote so we can learn more about Vector's personality programming.13 points
 
-![graph of story points for vector project](https://imgur.com/a/GB9FPj0)
+![graph of story points for vector project](https://i.imgur.com/KwjblKB.jpg)
 
